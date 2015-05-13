@@ -1,0 +1,1 @@
+Este es un prototipo de la utilización de programación lineal para optimizar los recursos de una lista de compras.
